@@ -1,0 +1,6 @@
+# Personal device data lives in the private battery-data repo, never here
+devices/
+data/
+*.xml
+battery-report.html
+battery-guard-launch.vbs

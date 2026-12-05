@@ -5,6 +5,15 @@ the laptop battery is charging **and** at or above 80%, prompting you to unplug
 the charger. Meant as a manual substitute for laptops without a hardware/BIOS
 charge-limit feature.
 
+## When NOT to use this
+
+If your laptop already has a hardware charge limit (for example Lenovo Vantage
+"Battery Charge Threshold" on ThinkPads, or a BIOS/ASUS/Dell equivalent), use that
+instead and leave this guard off. The hardware limit stops charging even when the
+laptop sleeps or is shut down; this popup only works while you are looking at the
+screen. Running both just shows the popup forever, because the battery then sits
+at the limit while plugged in.
+
 ## How it works
 
 - `battery-guard.ps1` polls power status every 5 seconds via
